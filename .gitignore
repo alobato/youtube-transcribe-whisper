@@ -1,0 +1,9 @@
+# Transcript output
+output.txt
+
+# Temporary subtitle files (left behind if script fails)
+transcript.*.srt
+
+# yt-dlp partial/temp files
+*.part
+*.ytdl
